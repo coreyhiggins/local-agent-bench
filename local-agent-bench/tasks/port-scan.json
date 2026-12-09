@@ -1,0 +1,9 @@
+{
+  "name": "port-scan",
+  "prompt": "Write one Python file, scanner.py. It takes ports as argv (e.g. `python scanner.py 22 80 1`) and prints one line per port: `PORT open` if something listens on localhost on that port, `PORT closed` otherwise. Standard library only. Reply with the file contents in one python code block, nothing else.",
+  "run": ["python", "scanner.py", "22", "1"],
+  "check": {
+    "kind": "stdout-lines-regex",
+    "expect": ["\\d+ (open|closed)", "\\d+ (open|closed)"]
+  }
+}

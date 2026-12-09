@@ -1,0 +1,10 @@
+{
+  "name": "todo-cli",
+  "prompt": "Write one Python file, todo.py. It is a CLI: `python todo.py add TEXT` appends TEXT to todos.txt (created if missing), `python todo.py list` prints each todo on its own line. Use only the standard library. Reply with the file contents in one python code block, nothing else.",
+  "run": ["python", "todo.py", "add", "buy milk"],
+  "check": {
+    "kind": "stdout-contains",
+    "expect": ["buy milk"],
+    "after": ["python", "todo.py", "list"]
+  }
+}

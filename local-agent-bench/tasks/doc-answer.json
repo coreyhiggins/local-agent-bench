@@ -1,0 +1,9 @@
+{
+  "name": "doc-answer",
+  "prompt": "Here is a document:\n\n[SETUP] Install the engine with `pip install local-agent-bench`. Start a server with `bench serve --port 8080`.\n[TASKS] Three tasks ship with the tool: todo-cli, port-scan, doc-answer.\n[REPORTS] Run `bench.py --tasks tasks/ --out report.md` for a full Markdown report.\n\nAnswer each question in one line, citing the section name in brackets. Questions:\n1. How do you install the tool?\n2. Which tasks ship with it?\n3. What command produces a Markdown report?",
+  "check": {
+    "kind": "stdout-contains",
+    "expect": ["[SETUP]", "[TASKS]", "[REPORTS]", "pip install local-agent-bench"],
+    "after": []
+  }
+}
